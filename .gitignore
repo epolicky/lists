@@ -1,0 +1,34 @@
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+secrets*
+
+# Personal Claude Code settings
+.claude/settings.local.json
+.claude/worktrees/
+CLAUDE.local.md
+
+# Exports of the app's saved data (real data belonging to the people who use it)
+/data/
+/exports/
+/backups/
+*.csv
+*.xlsx
+*.db
+*.sqlite
+*.sqlite3
+*.sql
+*.dump
+
+# Logs, dependencies and OS files
+*.log
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini
